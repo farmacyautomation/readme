@@ -1,0 +1,25 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Review Syncer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4338CA"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- sync ring: two arcs -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round">
+    <path d="M149.75,227.53 A110,110 0 0 1 362.25,227.53"/>
+    <path d="M362.25,284.47 A110,110 0 0 1 149.75,284.47"/>
+  </g>
+  <!-- arrowheads -->
+  <g fill="#FFFFFF">
+    <path d="M368.8,252 L340.9,232.7 L383.1,221.3 Z"/>
+    <path d="M143,259.5 L170.85,278.8 L128.65,290.2 Z"/>
+  </g>
+
+  <!-- review star -->
+  <path d="M256,194 L271.28,234.97 L314.97,236.84 L280.73,264.03 L292.44,306.16 L256,282 L219.56,306.16 L231.27,264.03 L197.03,236.84 L240.72,234.97 Z"
+        fill="#FBBF24"/>
+</svg>

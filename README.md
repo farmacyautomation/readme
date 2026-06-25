@@ -1,3 +1,5 @@
-# Review Syncer
+# Review Synker
 
-Custom, GitHub-hosted script to keep product reviews up to date.
+Sync Judge.me reviews to metadata for custom reviews display (internal)
+
+Ask IT for more info.
